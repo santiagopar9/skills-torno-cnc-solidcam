@@ -40,7 +40,7 @@ Prueba completa (con SolidWorks y SolidCAM): pasa un plano y el `.SLDPRT` y píd
 
 ## Qué quiero que me reporten
 
-Abre un issue con la plantilla que corresponda:
+Abre un issue y copia en él la plantilla que corresponda de la carpeta `plantillas-issues/`:
 - **Error**: algo que la skill hizo mal (cálculo, código G, clic que no funciona, dato inventado).
 - **Prueba exitosa**: qué pieza probaste y qué salió bien; también sirve.
 - **Sugerencia**: cosas que faltan (otros materiales, otras operaciones, otros softwares).
