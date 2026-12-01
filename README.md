@@ -1,6 +1,6 @@
 # Skills de Claude para torno CNC y MBD (SolidWorks / SolidCAM)
 
-Dos skills de Claude hechas por un estudiante de Ingeniería Mecatrónica para el curso de Tecnología Mecánica. Están en fase de pruebas y se buscan testers.
+Dos skills de Claude hechas por un estudiante. Están en fase de pruebas y se buscan testers.
 
 | Skill | Qué hace |
 |---|---|
